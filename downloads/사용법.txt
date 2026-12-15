@@ -1,0 +1,13 @@
+SequenceFlow Windows x64
+
+1. ZIP 전체를 원하는 폴더에 풉니다.
+2. 같은 폴더에 있는 SequenceFlow.exe를 더블클릭합니다.
+3. Java 21 이상이 없으면 첫 실행에서 Eclipse Temurin을 내려받습니다.
+
+Windows 10/11 x64와 Microsoft Edge WebView2 Runtime이 필요합니다.
+WebView2 설치: https://developer.microsoft.com/microsoft-edge/webview2/
+
+Windows가 다운로드한 스크립트를 차단하면 ZIP 파일을 우클릭하고
+속성 → 차단 해제를 적용한 뒤 다시 압축을 풉니다.
+
+Windows 위젯을 닫으면 실행기가 시작한 Spring Boot 서버도 종료됩니다.
